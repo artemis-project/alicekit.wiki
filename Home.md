@@ -1,3 +1,4 @@
+![Imgur](http://i.imgur.com/32tsdgw.png)
 Welcome to the official wiki for **AliceKit**, a beautiful way of creating apps and extensions using Swift and Qt.
 
 # About AliceKit
