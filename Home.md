@@ -11,6 +11,6 @@ AliceKit was created in hopes of creating a fluid development system for future 
 # Get Started with AliceKit
 AliceKit is an evolving system and we hope to have a meta-package of sorts ready to really make AliceKit its best. Soon, you'll be able to automate the process with **[The Swift Machine](http://www.github.com/artemis-project/swift-machine/)**
 > Note: Our tutorials are written for systems running **Ubuntu 16.04 LTS**, but it should technically work across other systems, with a few adjustments.
-1. [Acquire Packages (manually)](Acquire Packages Manually)
-2. [Install Qlift Systemwide](Install_Qlift_Systemwide)
-3. [Creating an AliceKit App](Creating_Apps)
+1. [Acquire Packages (manually)](Acquire-Packages-Manually)
+2. [Install Qlift Systemwide](Install-Qlift-Systemwide)
+3. [Creating an AliceKit App](Creating-Apps)
