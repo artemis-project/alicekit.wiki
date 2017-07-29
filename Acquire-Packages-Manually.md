@@ -7,4 +7,4 @@ We recommend starting with a clean install of Ubuntu; this will help avoid error
 3. You'll need to copy the usr directory to the file system's usr directory; this will require superuser permissions. (You're merging the two folders together to install Swift systemwide).
 4. To confirm that Swift has been installed correctly, run ```swift --version``` into the terminal.
 
-Up next: [Install Qlift Systemwide &rsaquo;](Install Qlift Systemwide)
+Up next: [Install Qlift Systemwide &rsaquo;](Install-Qlift-Systemwide)
