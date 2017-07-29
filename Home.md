@@ -14,4 +14,4 @@ AliceKit is an evolving system and we hope to have a meta-package of sorts ready
 > Note: Our tutorials are written for systems running **Ubuntu 16.04 LTS**, but it should technically work across other systems, with a few adjustments.
 1. [Acquire Packages (manually)](Acquire-Packages-Manually)
 2. [Install Qlift Systemwide](Install-Qlift-Systemwide)
-3. [Creating an AliceKit App](Creating-Apps)
+3. [Creating an AliceKit App](Creating-AliceKit-Apps)
